@@ -1,6 +1,6 @@
-# LLM Karteikarten
+# LLM Flashcards
 
-Lernkarten (127 Stück, englisch) zur Vorlesung *Large Language Models, Prompting & Agentic AI*.
-Eine einzelne `index.html`, kein Build-Schritt, läuft auf GitHub Pages und im Handy-Browser.
+127 flashcards for the lecture *Large Language Models, Prompting & Agentic AI*.
+A single `index.html`, no build step. Runs on GitHub Pages and in mobile browsers.
 
-Fortschritt wird nur lokal im Browser gespeichert (localStorage).
+Progress is stored locally in the browser only (localStorage).
